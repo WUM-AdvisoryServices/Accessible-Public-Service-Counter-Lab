@@ -1,0 +1,2 @@
+visit_code,site_code,phase,service_code,wait_minutes,finished_same_visit,barrier_code
+AC-001,C1,pilot,service_A,16,yes,sign_visibility
